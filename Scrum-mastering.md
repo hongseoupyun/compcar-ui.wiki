@@ -1,4 +1,4 @@
-Every morning during [[Standup]], go around the team and:
+Every night during [[Standup]], go around the team and:
 
 - Get everyone to answer the 3 [[Standup]] questions 
 - Keep the [[Standup]] moving forward (~2 mins per person) to try to finish it within ~15 mins
