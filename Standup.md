@@ -1,4 +1,4 @@
-Everyday, we get together for 15 minutes at 11PM EST on to ask each team member:
+Everyday, we get together for 15 minutes at 11AM EST on to ask each team member:
 
 - What did you do yesterday?
 - What are you going do today?
